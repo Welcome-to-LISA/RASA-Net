@@ -12,6 +12,9 @@ RASA-Net reconstructs a target-date hyperspectral image (HSI) from two source-da
 - **Spectral Innovation Assimilation (SIA)** uses target-MSI residuals and source spectral subspaces to refine reflectance magnitude and shape.
 - **Source-Harmonized Symmetric Drift Randomization (SH-SDR)** addresses MSI drift during training. Parameter-free inference calibration uses the available target MSI and source spectral priors.
 
+![RASA-Net architecture](assets/fig1_rasa_architecture.png)
+
+*Figure 1. (a) Overall architecture of RASA-Net. (b) Inference phase with day-of-year weighting over the two reference branches. (c) RAST. (d) SIA. (e) Refiner.*
 ## Installation
 
 Use a clean Python 3.10 or later environment, then install PyTorch and NumPy via the dependency file.
